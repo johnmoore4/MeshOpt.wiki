@@ -1,0 +1,1 @@
+MeshOpt is a code that generates high order GMSH meshes from an input linear GMSH mesh and reference CAD geometry in the form of a STEP file. The purpose of this wiki is to provide a general overview of how to use MeshOpt and to walk trough several test cases.
