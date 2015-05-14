@@ -71,5 +71,34 @@ The configuration is similar to that of the RAE2822 airfoil, the primary differe
 
 This is required in 3D in order to force GMSH to write out the appropriate elements along with their physical entities.
 
+To generate the mesh, we can use the following GMSH command:
+
+`gmsh -3 -optimize -smooth 3 SphereSymmetry.geo`
+
+which creates a mesh named `SphereSymmetry.msh`. The `-optmize` argument tells GMSH to optmize the 3D mesh, while the `-smooth 3` argument tells GMSH to apply three smoothing iterations. It is recommended that users optimize and smooth 3D meshes, unless an anisotropic meshing algorithm is used (more on this in the next tutorial).
+
+
+
 ### Generate High-Order Mesh
+We will now generate a p=4 mesh with optimized nodal interpolation points using MeshOpt. The MeshOpt.config file for this case is replicated below.
+```
+CaseParameters{
+	GMSHFileName = SphereSymmetry.msh;
+	STEPFileName = /home/john/Dropbox/Rhino3D/SolidSphere/Sphere25CSymmetry.stp;
+}
+
+BLParameters{
+	GenerateBL = true;
+	Thickness = 0.3;
+	NLayers = 4;
+}
+
+HighOrderParameters{
+	Order = 4;
+	TargetMinQuality = 0.9;
+        OptimizedNodeSpacing = true;
+
+}
+```
+This configuration file is essentially identical to that of the RAE2822 case, the primary difference being the number of layers and target thickness. We can now execute MeshOpt in the working directory, and a file named `meshopt.msh` will be generated, since no value for `OutputFileName` was specified.
 
