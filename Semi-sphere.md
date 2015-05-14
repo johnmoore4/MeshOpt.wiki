@@ -62,3 +62,10 @@ Field[10].FieldsList = {5,6,8};
 
 Background Field = 10;
 ```
+
+The configuration is similar to that of the RAE2822 airfoil, the primary difference being that we specify the boundary conditions as Physical Surfaces rather than Physical Lines. In this case, we set the far-field to have a physical ID of 6, the symmetry plane to have an ID of 6, and the semi-sphere surface to have an ID of 7. Note that for 3D cases we must now specify Physical Volume(0) = {1} in contrast to the 2D case where we specified a physical surface. Also, we need count the number of lines in the step model (24, in this case) and add the following line:
+
+`Physical Line(0) = {1:24};`
+
+This is required in 3D in order to force GMSH to write out the appropriate elements along with their physical entities.
+
