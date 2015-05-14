@@ -4,4 +4,5 @@
 * [[Configuration File]]
 * [[Tutorials]]
   * [[RAE2822 Airfoil]]
+  * [[Semi-sphere]]
 * [[Troubleshooting]]
