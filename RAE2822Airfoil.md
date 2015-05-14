@@ -69,7 +69,12 @@ We start by defining the far-field and surface mesh size field lengths, fflc and
 
 Next, we create a threshold field defined by an attractor. The attractor will refine the mesh around the geometric points 5 and 6, which are located at the leading and trailing edges. Several box fields are generated, and finally we take the minimum of fields 2,5, and 6 using the `Min` field. Lastly we set be background field to be the Min field.
 
-We can now set up a MeshOpt.config file, the contents of which are replicated below.
+Now it's time to create the mesh:
+
+`gmsh -2 rae2822.geo`
+
+
+Next we set up a MeshOpt.config file, the contents of which are replicated below.
 ```
 CaseParameters{
 	GMSHFileName = rae2822.msh;
@@ -91,3 +96,4 @@ HighOrderParameters{
 }
 
 ```
+The 
