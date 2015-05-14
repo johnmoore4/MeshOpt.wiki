@@ -1,0 +1,93 @@
+This tutorial details how to generate a 2D GMSH mesh of a RAE2822 airfoil. The case files are provided in the directory Demo/rae2822Airfoil/.
+
+First, all meshes generated with MeshOpt will need to reference a CAD geometry in the form of a STEP file. We can take a look at the STEP file by opening it with gmsh: `gmsh rae2822Square.stp'. You will need to set the appropriate boundary conditions for each line in the STEP file. To do this, in the GMSH gui go to Tools->Options->Geometry and click the box that says 'Line labels'. We will want to use an attractor field for the leading and trailing edges, so we will also need the point labels. We can turn them on by checking the box 'Point labels' in the same menu. If we zoom into the airfoil, we will see something like:
+[image]
+Let's assume we want to run a CFD simulation with this mesh, and want to set the bounding box to a far-field boundary condition and the airfoil surface to a no-slip condition. The far-field boundary will be geometry lines 1-4 and the viscous boundary will be composed of lines 5 and 6. For refinement purposes, we note that the leading and trailing edges are defined by points 5 and 6.
+
+We can now generate a gmsh geometry file; let's call is rae2822.geo. The content's of the file are replicated below.
+
+```
+fflc = 10.0;
+surf_len = 0.1;
+lete_factor = 0.25;
+
+Geometry.Tolerance = 1.0e-12;
+Mesh.CharacteristicLengthMax = fflc;
+Mesh.CharacteristicLengthExtendFromBoundary = 1;
+Mesh.SaveParametric = 1;
+Merge "rae2822Square.stp";
+
+// Set physical tags for boundary conditions
+Physical Line(6) = {1:4};
+Physical Line(7) = {5,6};
+
+
+Physical Surface(0) = {1};
+
+
+Field[1] = Attractor;
+Field[1].NodesList = {5,6};
+
+
+Field[2] = Threshold;
+Field[2].IField = 1;
+Field[2].LcMin = 0.01;
+Field[2].LcMax = 0.05;
+Field[2].DistMin = 0.0;
+Field[2].DistMax = 0.15;
+Field[2].StopAtDistMax = 1;
+
+
+Field[5] = Box;
+Field[5].VOut = fflc;
+Field[5].VIn = surf_len;
+Field[5].XMax = 5;
+Field[5].XMin = -1;
+Field[5].YMax = 1.0;
+Field[5].YMin = -1.0;
+Field[5].ZMax = 1;
+Field[5].ZMin = -1;
+
+Field[6] = Box;
+Field[6].VOut = fflc;
+Field[6].VIn = 5*surf_len;
+Field[6].XMax = 25.0;
+Field[6].XMin = -5;
+Field[6].YMax = 3.0;
+Field[6].YMin = -3.0;
+Field[6].ZMax = 1;
+Field[6].ZMin = -1;
+
+
+Field[10] = Min;
+Field[10].FieldsList = {2,5,6};
+
+Background Field = 10;
+```
+
+We start by defining the far-field and surface mesh size field lengths, fflc and surf_len, respectively. We then set some GMSH parameters, which are detailed in GMSH's user manual. The critical parameter here is `Mesh.SaveParametric=1' which tells GMSH to save the parametric coordinates of the nodes.
+
+Next, we create a threshold field defined by an attractor. The attractor will refine the mesh around the geometric points 5 and 6, which are located at the leading and trailing edges. Several box fields are generated, and finally we take the minimum of fields 2,5, and 6 using the `Min` field. Lastly we set be background field to be the Min field.
+
+We can now set up a MeshOpt.config file, the contents of which are replicated below.
+```
+CaseParameters{
+	GMSHFileName = rae2822.msh;
+	STEPFileName = rae2822Square.stp;
+
+}
+
+BLParameters{
+	GenerateBL = true;
+	Thickness = 0.05;
+	NLayers = 5;
+	GrowthRatio = 1.5;
+}
+
+HighOrderParameters{
+	Order = 4;
+	TargetMinQuality = 0.8;
+	OptimizedNodeSpacing = true;
+}
+
+```
