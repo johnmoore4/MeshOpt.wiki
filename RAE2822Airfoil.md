@@ -74,7 +74,7 @@ We can now set up a MeshOpt.config file, the contents of which are replicated be
 CaseParameters{
 	GMSHFileName = rae2822.msh;
 	STEPFileName = rae2822Square.stp;
-
+	OutputFileName = rae2822BL.msh;
 }
 
 BLParameters{
