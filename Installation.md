@@ -9,7 +9,7 @@ MeshOpt links to four external libraries:
 *  Armadillo (wrapper or BLAS) --[ http://arma.sourceforge.net/]( http://arma.sourceforge.net/)
 *  libLBFGS -- [http://www.chokkan.org/software/liblbfgs/](http://www.chokkan.org/software/liblbfgs/)
 
-The path to the OpenCascade installation root (most likely /usr if you install with a package installer) must be passed to CMake when configuring. A sample configuration script is provided in the project root directory Demo.
+The path to the OpenCascade installation root must be passed to CMake when configuring. A sample configuration script is provided in the project root directory Demo.
 
 The other three libraries will be downloaded and installed automatically if their CMake variables are not set by the user. See the sample installation script for an example of how to override the BLAS/LAPACK libraries.
 
