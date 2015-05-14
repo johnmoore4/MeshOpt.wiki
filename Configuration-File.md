@@ -21,4 +21,7 @@ Parameter lists begin with the parameter list name and enclose the list options 
 
 
 ### HighOrderParameters
+* Order (default = 2) -- The order of the mesh elements to generate.
+* OptimizedNodeSpacing (default = false) -- Whether or not to used optimized node spacing.
+* TargetMinQuality (defalut = 0.9) -- The target minimum quality of the mesh elements.
 
