@@ -1,7 +1,9 @@
 This tutorial details how to generate a 2D GMSH mesh of a RAE2822 airfoil. The case files are provided in the directory Demo/rae2822Airfoil/.
 
 First, all meshes generated with MeshOpt will need to reference a CAD geometry in the form of a STEP file. We can take a look at the STEP file by opening it with gmsh: `gmsh rae2822Square.stp'. You will need to set the appropriate boundary conditions for each line in the STEP file. To do this, in the GMSH gui go to Tools->Options->Geometry and click the box that says 'Line labels'. We will want to use an attractor field for the leading and trailing edges, so we will also need the point labels. We can turn them on by checking the box 'Point labels' in the same menu. If we zoom into the airfoil, we will see something like:
-[image]
+
+![](https://s3.amazonaws.com/flowedgedata/LineLabels.png)
+
 Let's assume we want to run a CFD simulation with this mesh, and want to set the bounding box to a far-field boundary condition and the airfoil surface to a no-slip condition. The far-field boundary will be geometry lines 1-4 and the viscous boundary will be composed of lines 5 and 6. For refinement purposes, we note that the leading and trailing edges are defined by points 5 and 6.
 
 We can now generate a gmsh geometry file; let's call is rae2822.geo. The content's of the file are replicated below.
@@ -109,7 +111,6 @@ We set `Thickness = 0.05`, which sets the target boundary layer thickness. Note 
 
 Lastly, we specify the HighOrderParameters list. For this example we set the order to 4 and the target minimum quality to 0.9. This ensures that elements with qualities greater than 0.9 are not optimized, saving resources. Finally we set `OptimizedNodeSpacing = true' to indicate that we would like to use optimized nodal interpolation.
 
-It's finally time to run MeshOpt and generate our high order mesh by running by simply executing the binary in the working directory. After several seconds, MeshOpt should have written out a file named `rae2822BL.msh`. If you inspect the mesh with GMSH, it will look a little odd since we selected to use optimized node spacing. 
+It's finally time to run MeshOpt and generate our high order mesh by running by simply executing the binary in the working directory. After several seconds, MeshOpt should have written out a file named `rae2822BL.msh`.
 
-
-You can generate a mesh without optimized node spacing if you'd like, and it should look much nicer.
+![Zoom of leading edge](https://s3.amazonaws.com/flowedgedata/p4nodes.png)
