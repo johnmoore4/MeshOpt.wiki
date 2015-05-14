@@ -1,3 +1,5 @@
+### Generating GMSH Mesh
+
 In this tutorial we will cover generating a high order mesh containing a boundary layer about half of a sphere with a symmetry plane. This case is located in the Demo/SymmetricSphere directory and will reference the geometry file `Sphere25CSymmetry.stp`. The GMSH configuration file `SphereSymmetry.geo` is shown below.
 
 ```
