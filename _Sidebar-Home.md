@@ -1,1 +1,3 @@
-[https://github.com/johnmoore4/MeshOpt/wiki/Instillation]
+[https://github.com/johnmoore4/MeshOpt/wiki/Installation](install)
+
+
