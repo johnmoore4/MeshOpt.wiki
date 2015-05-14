@@ -3,5 +3,5 @@
 * [[Installation]]
 * [[Configuration File]]
 * [[Tutorials]]
-  * [[RAE2822 Airfoil]
+  * [[RAE2822 Airfoil]]
 * [[Troubleshooting]]
