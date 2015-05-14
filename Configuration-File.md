@@ -13,7 +13,8 @@ Parameter lists begin with the parameter list name and enclose the list options 
 ### BLParameters
 * Generate BL (default = false) -- Specifies whether or not to insert a boundary layer. If `true` a boundary layer with desired thickness `Thickness`, growth ratio `GrowthRatio`, and number of layers `NLayers` will be generated on all surfaces with GMSH physical ID `BLSurfID`.
 * HasBL (default = false) -- Specifies if the GMSH mesh already has a boundary layer. There is currently no check to ensure that the GMSH boundary layer is valid or compatible.
-* BLSurfaceID (default = 7) -- The physical surface ID on which to generate boundary layers.
+* BLSurfID (default = 7) -- The physical surface ID on which to generate boundary layers.
+* BLTermID (default = 20) -- The physical surface ID of symmetry or periodic surfaces in 3D.
 * Thickness (default = 0.01) -- The desired thickness of the boundary layer. Note that this will not be the actual thickness of the generated BL, only a target value.
 * GrowthRatio (defalut = 1.3) -- The growth factor (ratio between two successive thicknesses) of the boundary layer elements.
 * NLayers (defalut = 1) -- The number of layers to generate in the BL.
