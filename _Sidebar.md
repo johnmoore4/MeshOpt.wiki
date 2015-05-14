@@ -1,4 +1,7 @@
 * [[Home]]
 * [[What MeshOpt can-and can't do]]
 * [[Installation]]
+* [[Configuration File]]
 * [[Tutorials]]
+  * [[RAE2822 Airfoil]
+* [[Troubleshooting]]
