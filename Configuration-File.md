@@ -3,7 +3,9 @@ Each MeshOpt case must contain a file named MeshOpt.config in the current direct
 * BLParameters
 * HighOrderParameters
 
-Parameter lists begin with the parameter list name and enclose the list options in brackets. Comments are designated by a '#' and can be placed anywhere in the configuration file. The list of current valid options are detailed below for each of the parameter lists. A sample configuration file containing currently supported parameters and their default values is located in the Demo directory.
+Parameter lists begin with the parameter list name and enclose the list options in brackets. Comments are designated by a '#' and can be placed anywhere in the configuration file. The parameter name and value is always separated by an equal sign, and the assignment is terminated with a semicolon. White space should not matter. 
+
+The list of current valid options are detailed below for each of the parameter lists. A sample configuration file containing currently supported parameters and their default values is located in the Demo directory.
 
 ### CaseParameters
 * GMSHFileName (default = None) -- Path to the original GMSH mesh. Important: The mesh must be saved with the flag 'Mesh.SaveParametric=1' in order to save the parametric coordinates of the nodes. There are a few other nuances with the GMSH file that will be covered later. 
