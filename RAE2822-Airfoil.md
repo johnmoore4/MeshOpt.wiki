@@ -94,7 +94,7 @@ CaseParameters{
 
 BLParameters{
 	GenerateBL = true;
-	Thickness = 0.05;
+	Thickness = 0.1;
 	NLayers = 5;
 	GrowthRatio = 1.5;
 }
