@@ -1,6 +1,6 @@
 This is a list of the current capabilities and limitations of MeshOpt. We would like to be clear about the current limitations as to not waste anyone’s time.
 
-## What MeshOpt can do
+### What MeshOpt can do
 * Insert boundary layers (quads in 2D, and prisms in 3D) into an existing linear GMSH mesh. Please be aware that in 3D this process is slow. We are working to improve performance.
 * Generate high order curvilinear meshes using the CAD parametrization.
 * Untangle (if needed) and optimize the quality of the high order mesh.
