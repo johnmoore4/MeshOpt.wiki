@@ -1,1 +1,1 @@
-empty
+[[include:Home]]
