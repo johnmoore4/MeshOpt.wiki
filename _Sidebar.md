@@ -5,4 +5,5 @@
 * [[Tutorials]]
   * [[RAE2822 Airfoil]]
   * [[Semi-sphere]]
+  * [[Wing]]
 * [[Troubleshooting]]
