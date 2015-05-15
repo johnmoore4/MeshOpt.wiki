@@ -103,3 +103,5 @@ HighOrderParameters{
 This configuration file is essentially identical to that of the RAE2822 case, the primary difference being the number of layers and target thickness. We can now execute MeshOpt in the working directory, and a file named `meshopt.msh` will be generated, since no value for `OutputFileName` was specified.
 
 ![Surface with nodes](https://s3.amazonaws.com/flowedgedata/P4surface_w_nodes.png)
+
+Upon inspecting the mesh, we can see something odd going on near the element vertices. The problem is that GMSH is reading in elements that use optimized nodal interpolation points but performing the high order visualization using equispaced points. Note that if we generate the mesh with equispaced nodes, the mesh will look fine. 
