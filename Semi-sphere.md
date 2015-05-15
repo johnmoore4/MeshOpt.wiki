@@ -102,7 +102,7 @@ HighOrderParameters{
 
 }
 ```
-This configuration file is essentially identical to that of the RAE2822 case, the primary difference being the number of layers and target thickness, and specification of the symmetry plane physical ID with `BLTermID = 20`. We can now execute MeshOpt in the working directory, and a file named `meshopt.msh` will be generated, since no value for `OutputFileName` was specified.
+This configuration file is essentially identical to that of the RAE2822 case, the primary difference being the number of layers and target thickness, and specification of the symmetry plane physical ID with `BLTermID = 20`. Note that you must specify a `BLTermID` physical ID if you would like the boundary layer to terminate at a surface with a certain boundary condition, as is often the case with symmetry planes or periodic boundaries.  We can now execute MeshOpt in the working directory, and a file named `meshopt.msh` will be generated, since no value for `OutputFileName` was specified.
 
 ![Surface with nodes](https://s3.amazonaws.com/flowedgedata/P4surface_w_nodes.png)
 
