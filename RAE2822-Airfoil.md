@@ -97,6 +97,7 @@ BLParameters{
 	Thickness = 0.1;
 	NLayers = 5;
 	GrowthRatio = 1.5;
+        BLSurfID = 7;
 }
 
 HighOrderParameters{
@@ -109,7 +110,7 @@ HighOrderParameters{
 
 First we create the CaseParameters which specify general runtime level parameters. `GMSHFileName` and `STEPFileName` are set according to the files we have been using and generating, while we set `OutputFileName` to the name of whatever we would like MeshOpt to name our high order mesh file.
 
-Next we specify boundary layer parameters. If there will be no boundary layer in the mesh, this section can be omitted. For this example, we would like to generate a boundary layer, and we would like MeshOpt to make it (as opposed to GMSH). Therefore, we set `GenerateBL = true`. Alternatively, if we wanted to let MeshOpt know that GMSH created a single-layer-thick boundary layer and that MeshOpt should subdivide it, we could set `HasBL=true`.
+Next we specify boundary layer parameters. If there will be no boundary layer in the mesh, this section can be omitted. For this example, we would like to generate a boundary layer oh physical surface 7, and we would like MeshOpt to make it (as opposed to GMSH). Therefore, we set `GenerateBL = true` and `BLSurfID = 7`. Alternatively, if we wanted to let MeshOpt know that GMSH created a single-layer-thick boundary layer and that MeshOpt should subdivide it, we could set `HasBL=true`.
 
 We set `Thickness = 0.05`, which sets the target boundary layer thickness. Note that the actual thickness may differ, and may in fact be significantly less than desired. In these cases, it's best to increase the parameter and hope for the best.The number of layers is set to five with `NLayers = 5` and the boundary layer growth ratio is set to 1.5.
 
