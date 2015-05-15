@@ -1,1 +1,1 @@
-In this tutorial, we will cover generating a high order mesh for a wing with aspect ratio = 2 and a SD7003 airfol section.
+In this tutorial, we will cover generating a high order mesh for a wing with aspect ratio = 2 and a SD7003 airfol section. While MeshOpt can generate the boundary layer for this case, it is more effecient to use GMSH's boundary layer since MeshOpt is ineffecient in creating 3D boundary layers.
