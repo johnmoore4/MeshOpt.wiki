@@ -217,3 +217,4 @@ Since GMSH cannot visualize prism elements of order > 2, we will be limited to v
 
 Again, we see that the surface is not plotted smoothly, since GMSH assumes we generated the mesh with equispaced points. If we make another mesh, this time with equispaced node locations, we will see a nice smooth surface:
 
+![](https://s3.amazonaws.com/flowedgedata/WingSurfaceUniformP3.png)
