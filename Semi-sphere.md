@@ -91,6 +91,8 @@ BLParameters{
 	GenerateBL = true;
 	Thickness = 0.4;
 	NLayers = 4;
+	BLSurfID = 7;
+	BLTermID = 20;
 }
 
 HighOrderParameters{
@@ -100,7 +102,7 @@ HighOrderParameters{
 
 }
 ```
-This configuration file is essentially identical to that of the RAE2822 case, the primary difference being the number of layers and target thickness. We can now execute MeshOpt in the working directory, and a file named `meshopt.msh` will be generated, since no value for `OutputFileName` was specified.
+This configuration file is essentially identical to that of the RAE2822 case, the primary difference being the number of layers and target thickness, and specification of the symmetry plane physical ID with `BLTermID = 20`. We can now execute MeshOpt in the working directory, and a file named `meshopt.msh` will be generated, since no value for `OutputFileName` was specified.
 
 ![Surface with nodes](https://s3.amazonaws.com/flowedgedata/P4surface_w_nodes.png)
 
