@@ -89,7 +89,7 @@ CaseParameters{
 
 BLParameters{
 	GenerateBL = true;
-	Thickness = 0.3;
+	Thickness = 0.4;
 	NLayers = 4;
 }
 
@@ -105,3 +105,7 @@ This configuration file is essentially identical to that of the RAE2822 case, th
 ![Surface with nodes](https://s3.amazonaws.com/flowedgedata/P4surface_w_nodes.png)
 
 Upon inspecting the mesh, we can see something odd going on near the element vertices. The problem is that GMSH is reading in elements that use optimized nodal interpolation points but performing the high order visualization using equispaced points. Note that if we generate the mesh with equispaced nodes, the mesh will look fine. 
+
+Also note that the boundary layer thickness is not anywhere close to the prescribed 0.4 -- it appears to only be 0.1 or so. This is one of those cases where we had to request a larger boundary layer thickness than desired in order to obtain a valid high order boundary layer mesh. We are working on making boundary layer generation more robust.
+
+
