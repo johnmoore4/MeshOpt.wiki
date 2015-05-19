@@ -2,3 +2,4 @@ Instead of providing a comprehensive user guide, we present several example case
 
 * [[RAE2822 Airfoil]]
 * [[Semi-sphere]]
+* [[Wing]]
