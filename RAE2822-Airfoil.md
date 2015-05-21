@@ -114,8 +114,8 @@ Next we specify boundary layer parameters. If there will be no boundary layer in
 
 We set `Thickness = 0.05`, which sets the target boundary layer thickness. Note that the actual thickness may differ, and may in fact be significantly less than desired. In these cases, it's best to increase the `Thickness` parameter and hope for the best.The number of layers is set to five with `NLayers = 5` and the boundary layer growth ratio is set to 1.5.
 
-Lastly, we specify the HighOrderParameters list. For this example we set the order to 4 and the target minimum quality to 0.9. This ensures that elements with qualities greater than 0.9 are not optimized, saving resources. Finally we set `OptimizedNodeSpacing = true' to indicate that we would like to use optimized nodal interpolation.
+Lastly, we specify the `HighOrderParameters list`. For this example we set the order to 4 and the target minimum quality to 0.9. This ensures that elements with qualities greater than 0.9 are not optimized, saving resources. Finally we set `OptimizedNodeSpacing = true` to indicate that we would like to use optimized nodal interpolation.
 
-It's finally time to run MeshOpt and generate our high order mesh by running by simply executing the binary in the working directory. After several seconds, MeshOpt should have written out a file named `rae2822BL.msh`.
+It's finally time to run MeshOpt and generate our high order mesh by running by simply executing the binary in the working directory. After several seconds, MeshOpt should have written out a file named `rae2822BL.msh`. Below we can see the elements and their nodes near the leading edge:
 
 ![Zoom of leading edge](https://s3.amazonaws.com/flowedgedata/p4nodes.png)
