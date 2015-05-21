@@ -75,7 +75,7 @@ To generate the mesh, we can use the following GMSH command:
 
 `gmsh -3 -optimize -smooth 3 SphereSymmetry.geo`
 
-which creates a mesh named `SphereSymmetry.msh`. The `-optmize` argument tells GMSH to optmize the 3D mesh, while the `-smooth 3` argument tells GMSH to apply three smoothing iterations. It is recommended that users optimize and smooth 3D meshes, unless an anisotropic meshing algorithm is used (more on this in the next tutorial).
+which creates a mesh named `SphereSymmetry.msh`. The `-optimize` argument tells GMSH to optimize the 3D mesh, while the `-smooth 3` argument tells GMSH to apply three smoothing iterations. It is recommended that users optimize and smooth 3D meshes, unless an anisotropic meshing algorithm is used (more on this in the next tutorial).
 
 
 
