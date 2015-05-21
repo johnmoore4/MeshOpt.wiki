@@ -108,7 +108,7 @@ HighOrderParameters{
 
 ```
 
-First we create the CaseParameters which specify general runtime level parameters. `GMSHFileName` and `STEPFileName` are set according to the files we have been using and generating, while we set `OutputFileName` to the name of whatever we would like MeshOpt to name our high order mesh file.
+First we create the `CaseParameters` list which specifies general runtime level parameters. `GMSHFileName` and `STEPFileName` are set according to the files we have been using and generating, while we set `OutputFileName` to the name of whatever we would like MeshOpt to name our high order mesh file.
 
 Next we specify boundary layer parameters. If there will be no boundary layer in the mesh, this section can be omitted. For this example, we would like to generate a boundary layer oh physical surface 7, and we would like MeshOpt to make it (as opposed to GMSH). Therefore, we set `GenerateBL = true` and `BLSurfID = 7`. Alternatively, if we wanted to let MeshOpt know that GMSH created a single-layer-thick boundary layer and that MeshOpt should subdivide it, we could set `HasBL=true`.
 
