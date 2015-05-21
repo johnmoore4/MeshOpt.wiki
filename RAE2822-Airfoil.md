@@ -112,7 +112,7 @@ First we create the `CaseParameters` list which specifies general runtime level 
 
 Next we specify boundary layer parameters. If there will be no boundary layer in the mesh, this section can be omitted. For this example, we would like to generate a boundary layer on boundaries with a physical ID of 7, and we would like MeshOpt to make it (as opposed to GMSH). Therefore, we set `GenerateBL = true` and `BLSurfID = 7`. Alternatively, if we wanted to let MeshOpt know that GMSH created a single-layer-thick boundary layer and that MeshOpt should subdivide it, we could set `HasBL=true`.
 
-We set `Thickness = 0.05`, which sets the target boundary layer thickness. Note that the actual thickness may differ, and may in fact be significantly less than desired. In these cases, it's best to increase the parameter and hope for the best.The number of layers is set to five with `NLayers = 5` and the boundary layer growth ratio is set to 1.5.
+We set `Thickness = 0.05`, which sets the target boundary layer thickness. Note that the actual thickness may differ, and may in fact be significantly less than desired. In these cases, it's best to increase the `Thickness` parameter and hope for the best.The number of layers is set to five with `NLayers = 5` and the boundary layer growth ratio is set to 1.5.
 
 Lastly, we specify the HighOrderParameters list. For this example we set the order to 4 and the target minimum quality to 0.9. This ensures that elements with qualities greater than 0.9 are not optimized, saving resources. Finally we set `OptimizedNodeSpacing = true' to indicate that we would like to use optimized nodal interpolation.
 
