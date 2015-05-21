@@ -21,4 +21,4 @@ To build MeshOpt from source:
 4. Build and install the project: `make install`
 
 ## Running MeshOpt
-MeshOpt must be run in a directory containing a MeshOpt.config file. This file points to the geometry definition file and GMSH file in addition to specifying various runtime parameters. MeshOpt does not currently accept any command line arguments.
+MeshOpt must be run in the current working directory of a project, and must contain `MeshOpt.config` file. This file points to the geometry definition file and GMSH file in addition to specifying various runtime parameters. MeshOpt does not currently accept any command line arguments.
