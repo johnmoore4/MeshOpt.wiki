@@ -80,7 +80,7 @@ Now it's time to create the mesh:
 
 `gmsh -2 rae2822.geo`
 
-which creates a mesh named rae2822.msh.
+which creates a mesh named `rae2822.msh`.
 
 ### Generate High-Order Mesh
 
