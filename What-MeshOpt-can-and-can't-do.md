@@ -1,4 +1,4 @@
-This is a list of the current capabilities and limitations of MeshOpt. We would like to be clear about the current limitations as to not waste anyone’s time.
+This is a list of the current capabilities and limitations of MeshOpt.
 
 ### What MeshOpt can do
 * Insert boundary layers (quads in 2D, and prisms in 3D) into an existing linear GMSH mesh. Please be aware that in 3D this process is slow. We are working to improve performance.
