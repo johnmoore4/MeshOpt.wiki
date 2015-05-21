@@ -1,4 +1,4 @@
-This tutorial details how to generate a high order 2D mesh of a RAE2822 airfoil. Case files are provided in the directory `Demo/rae2822Airfoil`.
+This tutorial details how to generate a high order 2D mesh of a RAE2822 airfoil with a boundary layer. Case files are provided in the directory `Demo/rae2822Airfoil`.
 
 ### Generate GMSH Mesh
 
