@@ -14,6 +14,7 @@ The path to the OpenCascade installation root must be passed to CMake when confi
 The other three libraries will be downloaded and installed automatically if their CMake variables are not set by the user. See the sample installation script for an example of how to override the BLAS/LAPACK libraries.
 
 To build MeshOpt from source:
+
 1. Clone the project: `git clone https://github.com/johnmoore4/MeshOpt.git`
 2. Generate an installation script. See the sample script for more details.
 3. Run the installation script: `sh install_script.sh`
