@@ -1,2 +1,3 @@
-MeshOpt is certainly not a polished code, and is in the early stages of development. There are many limitations, and this section is meant to provide some advice about what to to when MeshOpt or GMSH fails.
+MeshOpt is certainly not a polished code, and is in the early stages of development. We recommend submitting bug reports using GitHub's issue tracker, and we will do our best to fix them. Also, feel free to post any questions you may have.
+
 
