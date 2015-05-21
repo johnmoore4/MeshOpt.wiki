@@ -182,7 +182,7 @@ We then set the background field as before. The last step is to add a boundary l
 
 We now generate the mesh:
 
-`gmsh -3 SD7003Rectangular.geo`
+`gmsh -3 -optimize -smooth 3 SD7003Rectangular.geo`
 
  
  
