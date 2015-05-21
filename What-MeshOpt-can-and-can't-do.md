@@ -13,7 +13,7 @@ This is a list of the current capabilities and limitations of MeshOpt.
 * Generate thick boundary layers.
 
 ### What MeshOpt can't do
-* Generate or ptimize high order pyramidal elements.
+* Generate or optimize high order pyramidal elements.
 * Guarantee that the mesh will be valid (i.e. will not have any degenerate elements).
 * Reference non watertight geometries (i.e. STEP files with duplicate edges, surfaces). 
 * MeshOpt is restricted to working with a CAD parametrization; it does not support GMSH's internal geometry parametrizations and does not link to any GMSH libraries. 
