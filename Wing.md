@@ -166,7 +166,7 @@ Field[4].ratio = 1.0;
 Background Field = 10;
 BoundaryLayer Field = 4;
 ```
-The first thing the file does is set the far-field length to 10 and the surface length to 0.03. Next, we choose to use GMSH's BAMG algorithm for 2D meshing by setting `Mesh.Algorithm = 7`. We've found that the BAMG algorithm does a good job at refining the mesh appropriately in areas of high curvature, as is the case at the wing tip near the trailing edge. the default Delauney algorithm will be used for 3D meshing.
+The first thing the file does is set the far-field length to 10 and the surface length to 0.03. Next, we choose to use GMSH's BAMG algorithm for 2D meshing by setting `Mesh.Algorithm = 7`. We've found that the BAMG algorithm does a good job at refining the mesh appropriately in areas of high curvature, as is the case at the wing tip near the trailing edge. The default Delauney algorithm will be used for 3D meshing.
 
 We then tell GMSH that all the geometric lines are physical, forcing them to be written to the mesh file using the command `Physical Line(0) = {1:29};`. It should be noted that these 'ghost' lines must have a physical ID of 0. We then set the far-field boundary to have a physical ID of 6 (for compatibility with our solver) and the wing surface to have a physical ID of 7 using `Physical Surface(6) = {1:6};` and `Physical Surface(7) = {17:14};`. 
 
