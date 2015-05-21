@@ -212,7 +212,7 @@ The primary difference between this configuration file and that of the previous 
 
 `./MeshOpt`
 
-Since GMSH cannot visualize prism elements of order > 2, we will be limited to viewing the surface mesh.
+Since GMSH cannot visualize prismatic elements of order > 2, we will be limited to viewing the surface mesh.
 ![](https://s3.amazonaws.com/flowedgedata/WingSurfaceP3.png)
 
 Again, we see that the surface is not plotted smoothly, since GMSH assumes we generated the mesh with equispaced points. If we make another mesh, this time with equispaced node locations, we will see a nice smooth surface:
