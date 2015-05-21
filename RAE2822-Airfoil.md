@@ -8,7 +8,7 @@ First, all meshes generated with MeshOpt will need to reference a CAD geometry i
 
 Let's assume we want to run a CFD simulation with this mesh, and want to set the bounding box to a far-field boundary condition and the airfoil surface to a no-slip condition. The far-field boundary will be geometry lines 1-4 and the viscous boundary will be composed of lines 5 and 6. For refinement purposes, we note that the leading and trailing edges are defined by points 5 and 6.
 
-We can now generate a gmsh geometry file; let's call is rae2822.geo. The content's of the file are replicated below.
+We can now generate a GMSH geometry file; let's call is rae2822.geo. The contents of the file are replicated below.
 
 ```
 fflc = 10.0;
