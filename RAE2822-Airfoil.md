@@ -2,7 +2,7 @@ This tutorial details how to generate a high order 2D mesh of a RAE2822 airfoil 
 
 ### Generate GMSH Mesh
 
-First, all meshes generated with MeshOpt will need to reference a CAD geometry in the form of a STEP file. We can take a look at the STEP file by opening it with gmsh: `gmsh rae2822Square.stp'. We will need to set the appropriate boundary conditions for each line in the STEP file. To do this, in the GMSH gui go to Tools->Options->Geometry and click the box that says 'Line labels'. We will want to use an attractor field for the leading and trailing edges, so we will also need the point labels. We can turn them on by checking the box 'Point labels' in the same menu. If we zoom into the airfoil, we will see something like:
+First, all meshes generated with MeshOpt will need to reference a CAD geometry in the form of a STEP file. We can take a look at the STEP file by opening it with gmsh: `gmsh rae2822Square.stp'. We will need to set the appropriate boundary conditions for each line in the STEP file. To do this, in the GMSH GUI go to Tools->Options->Geometry and click the box that says 'Line labels'. We will want to use an attractor field for the leading and trailing edges, so we will also need the point labels. We can turn them on by checking the box 'Point labels' in the same menu. If we zoom into the airfoil, we will see something like:
 
 ![](https://s3.amazonaws.com/flowedgedata/LineLabels.png)
 
