@@ -18,12 +18,12 @@ The list of current valid options are detailed below for each of the parameter l
 * `BLSurfID` (default = 7) -- The physical surface ID on which to generate boundary layers.
 * `BLTermID` (default = 20) -- The physical surface ID of symmetry or periodic surfaces in 3D.
 * `Thickness` (default = 0.01) -- The desired thickness of the boundary layer. Note that this will not be the actual thickness of the generated BL, only a target value.
-* `GrowthRatio` (defalut = 1.3) -- The growth factor (ratio between two successive thicknesses) of the boundary layer elements.
-* `NLayers` (defalut = 1) -- The number of layers to generate in the BL.
+* `GrowthRatio` (default = 1.3) -- The growth factor (ratio between two successive thicknesses) of the boundary layer elements.
+* `NLayers` (default = 1) -- The number of layers to generate in the BL.
 * `MaxBLGenIters` (default = 25) -- Maximum number of sweeps for the BL generation algorithm to take.
 
 ### HighOrderParameters
 * `Order` (default = 2) -- The order of the mesh elements to generate.
 * `OptimizedNodeSpacing` (default = false) -- Whether or not to used optimized node spacing.
-* `TargetMinQuality` (defalut = 0.9) -- The target minimum quality of the mesh elements.
+* `TargetMinQuality` (default = 0.9) -- Target minimum quality of the mesh elements.
 
