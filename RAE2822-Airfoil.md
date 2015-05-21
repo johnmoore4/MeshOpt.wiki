@@ -69,10 +69,10 @@ Field[10].FieldsList = {2,5,6};
 Background Field = 10;
 ```
 
-We start by defining the far-field and surface mesh size field lengths, fflc and surf_len, respectively. We then set some GMSH parameters, which are detailed in GMSH's user manual. The critical parameter here is `Mesh.SaveParametric=1' which tells GMSH to save the parametric coordinates of the nodes. 
+We start by defining the far-field and surface mesh size field lengths, fflc and surf_len, respectively. We then set some GMSH parameters, which are detailed in GMSH's user manual. The critical parameter here is `Mesh.SaveParametric=1` which tells GMSH to save the parametric coordinates of the nodes. 
 
-We then specify the boundary conditions on the edges with the Physical Line command. Note the line 
-`Physical Surface(0) = {1}`. This is very important. For some reason when 'Mesh.SaveParametric=1', GMSH will not save the mesh elements, only the boundary layer edges/faces. If we set a physical surface (for 2D meshes) or physical volume (for 3D), everything seems to be written out just fine.
+We then specify the boundary conditions on the edges with the `Physical Line()` command. Note the line 
+`Physical Surface(0) = {1}`. This is very important. For some reason when `Mesh.SaveParametric=1`, GMSH will not save the mesh elements, only the boundary layer edges/faces. If we set a physical surface (for 2D meshes) or physical volume (for 3D), everything seems to be written out just fine.
 
 Next, we create a threshold field defined by an attractor. The attractor will refine the mesh around the geometric points 5 and 6, which are located at the leading and trailing edges. Several box fields are generated, and finally we take the minimum of fields 2,5, and 6 using the `Min` field. Lastly we set be background field to be the Min field.
 
